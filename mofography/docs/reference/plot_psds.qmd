@@ -1,0 +1,3 @@
+# plot_psds (deprecated)
+
+Use [plot_csds](plot_csds.qmd) instead. `visualize.plot_psds` emits a `DeprecationWarning` and delegates to `plot_csds`.
