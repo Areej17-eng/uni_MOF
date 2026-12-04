@@ -1,0 +1,30 @@
+SimulationType                  MonteCarlo
+NumberOfCycles                  20000
+NumberOfInitializationCycles    20000
+NumberOfEquilibrationCycles     0
+RandomSeed                      1
+
+PrintEvery                      1000
+
+Movies                          yes
+WriteMoviesEvery                10
+
+RestartFile                     no
+ContinueAfterCrash              no
+RemoveAtomNumberCodeFromLabel   yes
+
+Forcefield                      local
+CutOffVDW                       12.8
+
+Framework                       0
+FrameworkName TOBKEC_clean
+UnitCells 5 2 2
+ExternalTemperature             87.3
+ExternalPressure                0.001
+
+Component 0 MoleculeName                 Ar 
+            MoleculeDefinition           local
+            TranslationProbability       1.0
+            ReinsertionProbability       1.0
+            SwapProbability              1.0
+            CreateNumberOfMolecules      0

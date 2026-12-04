@@ -1,0 +1,49 @@
+UseGPUReduction no
+Useflag yes
+
+NumberOfInitializationCycles 8000000
+NumberOfEquilibrationCycles  0
+NumberOfProductionCycles     8000000
+
+UseMaxStep  yes
+MaxStepPerCycle 1
+
+UseChargesFromCIFFile no
+MoviesEvery 8000000
+PrintEvery 80000
+
+RestartFile no
+RandomSeed  0
+
+BMCBiasingMethod LJ_Biasing
+
+NumberOfTrialPositions 10
+NumberOfTrialOrientations 10
+NumberOfBlocks 1
+AdsorbateAllocateSpace 10240
+NumberOfSimulations 1
+SingleSimulation yes
+
+DifferentFrameworks yes
+InputFileType cif
+FrameworkName ANUGOG_clean
+UnitCells 0 2 2 2
+
+ChargeMethod None
+Temperature 87.3
+Pressure    1
+
+OverlapCriteria 1e6
+CutOffVDW 12.8
+CutOffCoulomb 12.8
+EwaldPrecision 1e-6
+
+UseDNNforHostGuest no
+
+Component 0 MoleculeName             Ar
+            IdealGasRosenbluthWeight 1.0
+            FugacityCoefficient      1.0
+            TranslationProbability   1.0
+            ReinsertionProbability   1.0
+            SwapProbability          1.0
+            CreateNumberOfMolecules  0
